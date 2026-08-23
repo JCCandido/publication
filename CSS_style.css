@@ -1,0 +1,323 @@
+
+/* Utlização de fonte personalizada */
+@font-face {
+    font-family: "DEC Terminal";
+    src: url("CSS/Fontes/_decterm.ttf") format("truetype"); /*verificar esta fonte*/
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ==== uso de seletor universal * para os pseudoelementos ==== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+/* ==== Geral ====== */
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #000000;
+    color: #00ff66;
+
+    font-family: "DEC Terminal", "Courier New", monospace;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+header {
+    padding: 24px;
+}
+
+main {
+    width: 100%;
+    flex: 1;
+    padding: 40px 24px;
+}
+
+/* ==== Texto dos títulos ==== */
+h1 {
+    margin: 0;
+    color: #f7f9f7;
+
+    font-family: "DEC Terminal", "Courier New", monospace;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* ==== Texto dos subtítulos ====*/
+h2{
+     margin: 0;
+    color: #f7f9f7;
+
+    font-family: "DEC Terminal", "Courier New", monospace;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: left;
+
+}
+
+/* Parágrafos e textos gerais */
+p,
+li,
+label,
+input,
+select,
+textarea,
+button {
+    font-family: "DEC Terminal", "Courier New", monospace;
+}
+
+/* ==== Menu horizontal ==== */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.menu a {
+    color: #00ff66;
+
+    font-family: "DEC Terminal", "Courier New", monospace;
+    font-size: 24px;
+    font-weight: normal;
+
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* ==== Rodapé ==== */
+
+footer {
+    padding: 24px;
+
+    background-color: #000000;
+    color: #00ff66;
+}
+
+.marca {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 12px;
+
+    margin: 0;
+
+    font-family: "DEC Terminal", "Courier New", monospace;
+    font-size: 20px;
+}
+
+.icone-marca {
+    display: block;
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+/* ====  Página de contato ==== */
+
+.secao-contato {
+    width: min(100%, 760px);
+    margin: 0 auto;
+}
+
+.cabecalho-contato {
+    margin-bottom: 40px;
+}
+
+.identificador {
+    margin: 0 0 12px;
+
+    color: #00ff66;
+    font-size: 24px;
+    letter-spacing: 0.12em;
+}
+
+.secao-contato h1 {
+    margin: 0 0 20px;
+
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.introducao {
+    max-width: 600px;
+    margin: 0;
+
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+.form-contato {
+    padding: 32px;
+
+    background-color: #111411;
+    border: 1px solid #314035;
+    border-top: 5px solid #00ff66;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-bottom: 24px;
+}
+
+.campo label {
+    color: #00ff66;
+    font-size: 20px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 14px 16px;
+
+    background-color: #000000;
+    color: #ffffff;
+
+    border: 1px solid #4b554e;
+    border-radius: 0;
+
+    font: inherit;
+    font-size: 20px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.campo textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #737b76;
+    opacity: 1;
+}
+
+.campo input:hover,
+.campo select:hover,
+.campo textarea:hover {
+    border-color: #829087;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #00ff66;
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(0 255 102 / 20%);
+}
+
+.formulario-contato button {
+    padding: 15px 24px;
+
+    background-color: #00ff66;
+    color: #000000;
+
+    border: 2px solid #00ff66;
+
+    font-family: "DEC Terminal", "Courier New", monospace;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.form-contato button:hover {
+    background-color: transparent;
+    color: #00ff66;
+}
+
+.form-contato button:active {
+    transform: translateY(2px);
+}
+
+.form-contato button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* ==== Formatação Celularses ==== */
+
+@media (max-width: 600px) {
+    body {
+        font-size: 20px;
+    }
+
+    header {
+        padding: 20px 16px;
+    }
+
+    main {
+        padding: 32px 18px;
+    }
+
+    .menu {
+        gap: 12px 20px;
+    }
+
+    .menu a,
+    h1,
+    .secao-contato h1,
+    .introducao,
+    .identificador {
+        font-size: 20px;
+    }
+
+    .cabecalho-contato {
+        margin-bottom: 28px;
+    }
+
+    .form-contato {
+        padding: 24px 18px;
+    }
+
+    .form-contato button {
+        width: 100%;
+    }
+}

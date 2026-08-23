@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="CSS_style.css">
+
+    <title>Contato | Código Eletrônico</title>
+</head>
+
+/* ==== Menus === */
+<body>
+    <header>
+        <nav aria-label="Navegação principal">
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobremim.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li>
+                    <a href="contato.html" aria-current="page">Contato</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+/* ====  Principal do Formulario ==== */    
+<main>
+    <section class="secao-contato" aria-labelledby="titulo-contato">
+        <header class="cabecalho-contato">
+                
+                <h1>Contato</h1>
+
+                <p class="introducao">
+                    Preencha o formulário abaixo para enviar uma mensagem.
+                </p>
+        </header>
+
+        <form class="formulario-contato" action="#" method="post">
+            <div class="campo">
+                <label for="nome">Nome</label>
+                    /* === Estabelece as labels do formulario  === */
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        autocomplete="name"
+                        required
+                    >
+            </div>
+            
+            <div class="campo">
+                <label for="email">E-mail</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="nome@exemplo.com"
+                        autocomplete="email"
+                        required
+                    >
+            </div>
+
+            <div class="campo">
+                <label for="assunto">Assunto</label>
+
+                    <select id="assunto" name="assunto" required>
+                        <option value="" selected disabled>
+                            Selecione uma opção
+                        </option>
+                        <option value="projeto">Projeto</option>
+                        <option value="parceria">Parceria</option>
+                        <option value="duvida">Dúvida</option>
+                        <option value="outro">Outro assunto</option>
+                    </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Mensagem</label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="7"
+                        maxlength="1000"
+                        placeholder="Escreva sua mensagem"
+                        required
+                    ></textarea>
+            </div>
+
+            <button type="submit">Enviar mensagem</button>
+        </form>
+        </section>
+</main>
+
+/* === Rodape === */
+<footer>
+    <p class="marca">
+        <img src="Imagens/secur_horse.png" 
+             alt=""
+             class="icone-marca"
+        >
+        <span>Código Eletrônico 2026 &copy;</span>
+    </p>
+</footer>
+    <script src="scriptmenus.js"></script>
+</body>
+</html>
